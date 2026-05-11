@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Відео - Galanteria Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <video autoplay muted loop id="bgVideo">
+        <source src="background.mp4" type="video/mp4">
+        Ваш браузер не підтримує відео.
+    </video>
+
+    <header>
+        <nav class="top-nav">
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="about.html">Про нас</a></li>
+                <li><a href="services.html">Напрямки</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="video.html">Відео</a></li>
+                <li><a href="schedule.html">Розклад</a></li>
+                <li><a href="team.html">Команда</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="wrapper">
+        <aside class="side-nav">
+            <h3>Медіатека</h3>
+            <ul>
+                <li><a href="#">Процес роботи</a></li>
+                <li><a href="#">Огляди товарів</a></li>
+                <li><a href="#">Інтерв'ю</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <h1>Відеоогляд нашої майстерні</h1>
+            <p>Перегляньте короткий ролик про те, як ми створюємо наші шедеври (Вимога №2):</p>
+
+            <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; background: #000; border-radius: 15px; margin-top: 20px; box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);">
+                <iframe 
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;"
+                    src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                    title="YouTube video player" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div style="margin-top: 30px; background: rgba(255,255,255,0.05); padding: 20px; border-radius: 10px;">
+                <h3>Про що це відео?</h3>
+                <p>У цьому ролику ми показуємо етапи відбору шкіри, підготовку ескізів та фінальну збірку виробів. Кожен шов виконується вручну з особливою увагою до деталей.</p>
+            </div>
+
+            <div style="margin-top: 30px;">
+                <a href="index.html" style="color: #00d4ff; text-decoration: none;">← Повернутися на головну</a>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
